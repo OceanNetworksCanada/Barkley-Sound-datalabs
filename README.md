@@ -1,11 +1,11 @@
-Barkley Sound Data Lab
-Overview
+# Barkley Sound Data Lab
+## Overview
 
 This repository contains Jupyter notebooks and supporting files for the Barkley Sound Data Lab project. The materials are organized as a guided, notebook-based workflow focused on working with Ocean Networks Canada data from Barkley Sound.
 
 The notebooks were developed for use in Deepnote and may require some adaptation to run in other IDEs or local Jupyter environments.
 
-You can find the original project here:
+### You can find the original project here:
 
 Participant:
 https://deepnote.com/workspace/Ocean-Networks-Canadas-Workspace-d8a1a703-3320-4724-96bc-7195228468db/project/BMSC-2025-Participant-ade8ed14-1fe0-4dd8-a068-473cbde195a5/notebook/1-Glossary-5cd019a646c2409891b9175de9b87843?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=ade8ed14-1fe0-4dd8-a068-473cbde195a5
@@ -16,7 +16,7 @@ https://deepnote.com/workspace/ocean_networks_canada-d8a1a703-3320-4724-96bc-719
 Instructor:
 https://deepnote.com/workspace/Ocean-Networks-Canadas-Workspace-d8a1a703-3320-4724-96bc-7195228468db/project/BMSC-2025-Instructor-890ba78e-eed8-4349-8067-7ca4e958455f/notebook/3-Folger-Passage-2021-Instructor-f7a27f10abd141c597411ab60454cb1b?utm_source=share-modal&utm_medium=product-shared-content&utm_campaign=notebook&utm_content=890ba78e-eed8-4349-8067-7ca4e958455f
 
-Repository Structure
+## Repository Structure
 
 This repository contains the following top-level folder(s):
 
@@ -27,8 +27,15 @@ complete-notebooks/
 
 The participant folder contains the entire project, including notebooks (with uncomplete interactive sections), helper files, and image assets. The complete folder contains the complete versions of each notebook.
 
+BMSC-2026-Complete
 
-Notebook Order
+BMSC-2026-Participant
+
+The 2026 folders contain the revised version of the workshop from 2026. The main distinctions are the replacement of the Plotting Tutorial with a Python Tutorial (aimed at students with no programming experience) and several changes to the Folger passage and Phytoplankton Bloom notebooks, adding detail, self-guided exercises, and bug fixes.
+
+### the 2026 folders contain all images, helper functions, and other resources required to run them. The Particpant notebooks are set up to be completed by a student while the Complete notebooks are fully completed. 
+
+## Notebook Order
 
 This project contains four notebooks, numbered and intended to be completed sequentially:
 
